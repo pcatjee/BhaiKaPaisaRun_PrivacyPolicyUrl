@@ -1,0 +1,106 @@
+# Privacy Policy — Bhai Ka Paisa Run
+
+**Effective Date:** December 12, 2026  
+**Application Name:** Bhai Ka Paisa Run  
+**Package ID:** `com.pcatjee.bhaikapaisarun`  
+**Developer / Publisher:** `[YOUR_DEVELOPER_OR_COMPANY_NAME]`  
+**Contact Email:** `[YOUR_SUPPORT_OR_PRIVACY_EMAIL]`
+
+---
+
+## 1. Overview
+
+Thank you for playing **Bhai Ka Paisa Run** ("the Game"). We respect your privacy and are committed to keeping data collection minimal, transparent, and strictly limited to what is necessary to run the Game, save your progress, and—when enabled in production releases—support optional advertising and non-personal gameplay analytics.
+
+You can play **Bhai Ka Paisa Run** completely offline without creating an account or providing personal contact details.
+
+---
+
+## 2. Information We Do NOT Collect
+
+We do **not** require account registration and do **not** ask for or collect:
+- Your name, email address, phone number, or postal address
+- Contacts, photos, media files, camera, or microphone input
+- Precise GPS location
+- Payment card or banking details (in-game coins and cash bundles are virtual currency only and have no real-world monetary value)
+
+---
+
+## 3. Data Stored Locally on Your Device
+
+To provide core gameplay and retention features offline, the Game stores progress locally on your device using Android Capacitor Preferences (or browser `localStorage` in the web version):
+
+- Virtual wallet balance and lifetime coins earned
+- Personal best score, best distance, and run statistics (runs, dodges, near misses, Aura activations)
+- Unlocked and currently equipped cosmetic characters
+- Daily mission progress and 7-day daily reward claim history & streaks
+- Tutorial completion status
+- Your in-game preferences (Music, Sound Effects, Haptics, Reduced Motion, Auto-Aura, and Ads & Analytics Consent choice)
+
+This local save data never leaves your device unless you manually back up your device via OS-level backup tools. You can delete all local game data at any time by clearing the app's storage in Android Settings or uninstalling the Game.
+
+---
+
+## 4. Third-Party Services (When Enabled in Production Releases)
+
+### A. Google AdMob (Advertising)
+Production builds may integrate **Google AdMob** (`@capacitor-community/admob`) to show optional rewarded video ads (for reviving a run or doubling earned coins) and frequency-capped interstitial ads between runs.
+
+When AdMob is active and an internet connection is available, Google and its advertising partners may process device and network information such as:
+- Android Advertising ID (AAID) or app-set identifiers
+- IP address (used for coarse region/country determination and fraud prevention)
+- Ad impressions, clicks, and video completion events
+- Basic device diagnostics (OS version, device model, screen size)
+
+**Your Choice / Consent:**  
+In **Settings → Ads & Analytics Consent**, you can toggle between **ALLOW** and **LIMIT**. When set to **LIMIT**, the Game requests **non-personalized ads (`npa = true`)** from AdMob. You can also reset or opt out of personalized ads via your Android device settings (*Settings → Google → Ads*).
+
+For more information on how Google handles advertising data, see the [Google Privacy & Terms](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+
+### B. Firebase Analytics (Gameplay Telemetry)
+Production builds may integrate **Google Firebase Analytics** (`@capacitor-firebase/analytics`) to understand gameplay balance, crash-free completion rates, and feature usage.
+
+Events tracked are strictly non-personal gameplay and retention events (`game_started`, `game_over`, `run_duration`, `distance_reached`, `coins_collected`, `near_miss`, `aura_activated`, `character_unlocked`, `mission_completed`, `daily_reward_claimed`, `rewarded_ad_started`, `rewarded_ad_completed`, and `rewarded_ad_failed`) paired with an ephemeral, non-identifying session ID (`game_session_id`), game version, selected character ID, and numeric scores/distances.
+
+- The Game explicitly strips personal identifier fields before logging analytics events.
+- When **Settings → Ads & Analytics Consent** is set to **LIMIT**, Firebase Analytics collection is disabled in the app.
+- When offline, gameplay continues uninterrupted without requiring analytics connectivity.
+
+For more details, review [Google Analytics for Firebase Privacy Information](https://firebase.google.com/support/privacy).
+
+---
+
+## 5. Android Permissions
+
+**Bhai Ka Paisa Run** requests only minimal permissions required for standard operation:
+- `INTERNET` (and standard network state checks used by ad/analytics SDKs when enabled) — used solely for loading optional ads and sending consented analytics when online. The core game runs fully offline.
+
+---
+
+## 6. Children's Privacy
+
+**Bhai Ka Paisa Run** is not knowingly directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction) for the purpose of collecting personal information. We do not knowingly collect personal data from children. If you believe a child has provided personal information or have concerns regarding this policy, please contact us at `[YOUR_SUPPORT_OR_PRIVACY_EMAIL]` so we can promptly review and address the matter.
+
+---
+
+## 7. Data Retention & Your Rights
+
+- **Local Data:** Retained on your device until you clear app data or uninstall the Game.
+- **Third-Party Ad/Analytics Data:** Governed by Google AdMob and Firebase retention settings.
+- Depending on your jurisdiction (such as India's Digital Personal Data Protection Act, GDPR/EEA, UK GDPR, or US state privacy laws), you may have rights to withdraw consent, request information, or request deletion of data processed by third-party providers. You can withdraw consent inside the Game at any time under **Settings → Ads & Analytics Consent → LIMIT**.
+
+---
+
+## 8. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any updates will be posted at `[HOSTED_PRIVACY_POLICY_URL]` with an updated Effective Date.
+
+---
+
+## 9. Contact Us
+
+If you have questions or requests regarding this Privacy Policy, contact:
+
+- **Developer:** `[YOUR_DEVELOPER_OR_COMPANY_NAME]`
+- **Email:** `[YOUR_SUPPORT_OR_PRIVACY_EMAIL]`
+- **Public Policy URL:** `[HOSTED_PRIVACY_POLICY_URL]`
